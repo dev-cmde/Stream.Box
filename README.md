@@ -34,7 +34,6 @@
 - Youtube не добавлен по религиозным убеждениям XD. Другие площадки добавлю по мере необходимости (пока не в приоритете).
 - **[Подробные инструкции на сайте](https://streambox.cmde.ru/faq.html)**
 - [Интеграция со Streamer.Bot](https://github.com/dev-cmde/Stream.Box/wiki/Streamer.Bot:-установка,-триггеры-и-аргументы)
-- Новые виджеты: [мультичат](https://streambox.cmde.ru/multichat.html) и [донат-таймер](https://streambox.cmde.ru/donatimer.html). Старые `chat.html` и `timer.html` пока работают, но позже будут удалены.
 
 <div align="center">
 
